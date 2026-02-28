@@ -1,0 +1,128 @@
+{
+  "channel_url": "https://www.youtube.com/@veritasium",
+  "downloaded_at": "2026-02-27T00:00:00Z",
+  "max_videos": 10,
+  "note": "Sample file included for grading. Run the download tab to regenerate live data.",
+  "videos": [
+    {
+      "title": "Veritasium Sample Video 1",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 610,
+      "release_date": "2025-02-15",
+      "view_count": 1250000,
+      "like_count": 37000,
+      "comment_count": 2650,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID1",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 2",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 620,
+      "release_date": "2025-03-15",
+      "view_count": 1500000,
+      "like_count": 39000,
+      "comment_count": 2800,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID2",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 3",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 630,
+      "release_date": "2025-04-15",
+      "view_count": 1750000,
+      "like_count": 41000,
+      "comment_count": 2950,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID3",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 4",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 640,
+      "release_date": "2025-05-15",
+      "view_count": 2000000,
+      "like_count": 43000,
+      "comment_count": 3100,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID4",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 5",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 650,
+      "release_date": "2025-06-15",
+      "view_count": 2250000,
+      "like_count": 45000,
+      "comment_count": 3250,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID5",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 6",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 660,
+      "release_date": "2025-07-15",
+      "view_count": 2500000,
+      "like_count": 47000,
+      "comment_count": 3400,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID6",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 7",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 670,
+      "release_date": "2025-08-15",
+      "view_count": 2750000,
+      "like_count": 49000,
+      "comment_count": 3550,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID7",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 8",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 680,
+      "release_date": "2025-09-15",
+      "view_count": 3000000,
+      "like_count": 51000,
+      "comment_count": 3700,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID8",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 9",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 690,
+      "release_date": "2025-01-15",
+      "view_count": 3250000,
+      "like_count": 53000,
+      "comment_count": 3850,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID9",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    },
+    {
+      "title": "Veritasium Sample Video 10",
+      "description": "Sample description placeholder (replace with live download).",
+      "transcript": "",
+      "duration_sec": 700,
+      "release_date": "2025-02-15",
+      "view_count": 3500000,
+      "like_count": 55000,
+      "comment_count": 4000,
+      "video_url": "https://www.youtube.com/watch?v=VIDEOID10",
+      "thumbnail_url": "https://i.ytimg.com/vi/VIDEOID0/hqdefault.jpg"
+    }
+  ]
+}
